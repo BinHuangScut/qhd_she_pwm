@@ -1,0 +1,6 @@
+case_id,converter,topology,levels,num_angles,modulation_index,elim_harmonics,w1,w_elim,w_wthd,lam_ord,delta_min_deg,boundary_margin_deg,use_staggered_bounds
+chb_7l,7-level CHB,chb,7,3,0.65,5;7,4.0,40.0,40.0,0.0,0.0,0.0,false
+npc_3a,3-level NPC (3-angle),npc,3,3,0.70,5;7,4.0,40.0,40.0,6.0,2.0,0.0,false
+chb_11l,11-level CHB,chb,11,5,0.80,5;7;11;13,4.0,40.0,40.0,0.0,0.0,0.0,false
+npc_5a,3-level NPC (5-angle),npc,3,5,0.70,5;7;11;13,4.0,40.0,40.0,6.0,2.0,1.0,true
+chb_15l,15-level CHB,chb,15,7,0.80,5;7;11;13;17;19,4.0,40.0,40.0,0.0,0.0,0.0,false

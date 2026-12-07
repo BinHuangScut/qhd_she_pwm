@@ -1,0 +1,10 @@
+parameter,value,unit,description
+f_fund_hz,50.0,Hz,Fundamental output frequency
+v_dc_chb_cell_v,500.0,V,DC-link voltage per CHB H-bridge cell
+v_dc_npc_v,1500.0,V,Total DC-link voltage for 3-level NPC
+f_clk_hz,100000000.0,Hz,FPGA PWM timer clock frequency
+blanking_us,2.0,us,Interlock dead-time blanking interval
+dc_ripple_frac,0.02,ratio,Second-harmonic DC-link voltage ripple amplitude
+v_ce_drop_v,1.8,V,IGBT on-state forward voltage drop per conducting switch
+r_load_ohm,10.0,ohm,Balanced three-phase load resistance per phase
+l_load_h,0.012,H,Balanced three-phase load inductance per phase
